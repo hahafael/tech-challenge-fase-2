@@ -1,4 +1,4 @@
-<img width="1269" height="939" alt="image" src="https://github.com/user-attachments/assets/063b926b-bacd-4095-88be-fe3378dd5c6b" /># Tech Challenge – Fase 2
+# Tech Challenge – Fase 2
 ## Plataforma de Engenharia de Dados para Indicadores de Alfabetização
 
 ## 1. Objetivo
